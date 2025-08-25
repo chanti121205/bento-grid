@@ -1,0 +1,452 @@
+.attribution { font-size: 11px; text-align: center; display: none;}
+.attribution a { color: hsl(228, 45%, 44%); }
+
+@media (max-width: 768px) {
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 500;
+        background-color: hsl(0, 0%, 93%);
+    }
+    .card{
+        align-self: center;
+        margin: 50px;
+    }
+    .head{
+        background-color: hsl(256, 67%, 59%);
+        border-radius: 20px;
+        padding: 30px;
+        text-align: center;
+        width: 400px;
+        color: hsl(0, 0%, 100%);
+    }
+    .head-title{
+        font-size: 65px;
+        line-height: 60px;
+        margin-bottom: 24px;
+    }
+    small.y{
+        color: hsl(39, 100%, 71%);
+        font-size: 60px;
+    }
+    .stars{
+        width: 260px;
+        margin-bottom: 4px;
+    }
+    .head-rev{
+        font-size: 24px;
+        color: hsl(31, 66%, 93%);
+        margin-bottom: 15px;
+    }
+    .manage{
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 20px;
+        padding: 30px 30px 17px 30px;
+        text-align: center;
+        width: 400px;
+        margin-top: 40px;
+    }
+    .handle{
+        width: 400px;
+        margin-bottom: 20px;
+    }
+    .manage-des{
+        font-size: 30px;
+        margin-bottom: 0px;
+        text-align: left;
+        line-height: 30px;
+        font-weight: bold;
+    }
+    .maintain{
+        background-color: hsl(39, 100%, 71%);
+        border-radius: 15px;
+        padding: 30px 30px 0px 20px;
+        text-align: left;
+        width: 410px;
+        margin-top: 40px;
+        height: 257px;
+        overflow: hidden;
+    }
+    .maintain-des{
+        font-size: 30px;
+        margin-bottom: 20px;
+        text-align: left;
+        line-height: 30px;
+        font-weight: bold;
+    }
+    .cal{
+        margin-left: 0px;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+        width: 270px;
+    }
+    .schedule{
+        background-color: hsl(254, 88%, 90%);
+        border-radius: 15px;
+        padding: 30px 20px 30px 20px;
+        text-align: center;
+        width: 420px;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+    .sch-title{
+        font-size: 32px;
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: bold;
+    }
+    .sch-pic{
+        width: 420px;
+        margin-bottom: 20px;
+    }
+    .sch-des{
+        font-size: 26px;
+        text-align: center;
+    }
+    .grow{
+        background-color: hsl(256, 67%, 59%);
+        border-radius: 20px;
+        padding: 30px;
+        text-align: center;
+        width: 400px;
+        color: hsl(0, 0%, 100%);
+    }
+    .follow{
+        width: 335px;
+        margin-bottom: 40px;
+    }
+    .grow-des{
+        font-size: 46px;
+        text-align: center;
+        line-height: 40px;
+        font-weight: 630;
+        margin-bottom: 10px;
+    }
+    .per{
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 20px;
+        padding: 30px 30px 17px 30px;
+        text-align: left;
+        width: 400px;
+        margin-top: 40px;
+        margin-bottom: 30px;
+    }
+    .per-no{
+        font-size: 60px;
+        font-weight: 600;
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 0px;
+    }
+    .per-no p{
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .per-growth{
+        font-size: 22px;
+        font-weight: 500;
+        margin-bottom: 30px;
+    }
+    .per-people{
+        width: 220px;
+        margin-bottom: 10px;
+    }
+    .create{
+        background-color: hsl(31, 66%, 93%);
+        border-radius: 20px;
+        padding: 30px 30px 17px 30px;
+        text-align: left;
+        width: 400px;
+        margin-top: 40px;
+        margin-bottom: 30px;
+    }
+    .create-title{
+        font-size: 30px;
+        text-align: left;
+        line-height: 26px;
+        font-weight: 630;
+        margin-bottom: 25px;
+    }
+    .create-title small{
+        color: hsl(256, 67%, 59%);
+        font-weight: bold;
+        font-size: 30px;
+    }
+    .button{
+        width: 200px;
+        margin-bottom: 10px;
+    }
+    .write{
+        background-color: hsl(39, 100%, 71%);
+        border-radius: 15px;
+        padding: 25px 30px 0px 20px;
+        text-align: left;
+        width: 410px;
+        margin-top: 40px;
+    }
+    .write-des{
+        font-size: 40px;
+        text-align: left;
+        line-height: 36px;
+        font-weight: 630;
+        margin-bottom: 25px;
+    }
+    .write-img{
+        margin-bottom: 20px;
+        width: 280px;
+    }
+}
+
+
+
+@media (min-width: 769px) {
+    body{
+        font-family: "DM Sans", sans-serif;
+        font-weight: 500;
+        background-color: hsl(0, 0%, 93%);
+        padding: 10%;
+    }
+    .card{
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        justify-content: center;
+        gap: 40px;
+    }
+    .head{
+        background-color: hsl(256, 67%, 59%);
+        border-radius: 20px;
+        padding: 66px 0px;
+        text-align: center;
+        color: hsl(0, 0%, 100%);
+        width: 930px;
+        height: 300px;
+        grid-column-start: 2;
+        grid-column-end: 4;
+        grid-row-end: 1;
+        grid-row-start: 1;
+    }
+    .head-title{
+        font-size: 95px;
+        line-height: 90px;
+        margin-bottom: 45px;
+    }
+    small.y{
+        color: hsl(39, 100%, 71%);
+        font-size: 95px;
+    }
+    .stars{
+        width: 260px;
+        margin-bottom: 10px;
+    }
+    .head-rev{
+        font-size: 24px;
+        color: hsl(31, 66%, 93%);
+        margin-bottom: 10px;
+    }
+    .manage{
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 20px;
+        padding: 30px 30px 0px 30px;
+        text-align: center;
+        overflow: hidden;
+        width: 380px;
+        height: 380px;
+        grid-column-start: 2;
+        grid-column-end: 2;
+        grid-row-end: 2;
+        grid-row-start: 2;
+    }
+    .handle{
+        width: 560px;
+        margin-bottom: 20px;
+    }
+    .manage-des{
+        font-size: 60px;
+        margin-bottom: 0px;
+        text-align: left;
+        line-height: 45px;
+        font-weight: 600;
+    }
+    .maintain{
+        background-color: hsl(39, 100%, 71%);
+        border-radius: 15px;
+        padding: 30px 30px 0px 30px;
+        text-align: left;
+        width: 380px;
+        height: 380px;
+        overflow: hidden;
+        grid-column-start: 3;
+        grid-column-end: 3;
+        grid-row-end: 2;
+        grid-row-start: 2;
+    }
+    .maintain-des{
+        font-size: 55px;
+        margin-bottom: 21px;
+        text-align: left;
+        line-height: 50px;
+        font-weight: bold;
+        margin-left: 16px;
+        margin-top: 20px;
+    }
+    .cal{
+        margin-left: 16px;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+        width: 340px;
+    }
+    .schedule{
+        background-color: hsl(254, 88%, 90%);
+        border-radius: 20px;
+        padding: 40px;
+        text-align: left;
+        width: 270px;
+        overflow: hidden;
+        grid-column-start: 4;
+        grid-row-end: 3;
+        grid-row-start: 1;
+        height: 800px;
+    }
+    .sch-title{
+        font-size: 48px;
+        margin-bottom: 40px;
+        text-align: let;
+        font-weight: 500;
+        margin-top: 20px;
+        line-height: 40px;
+    }
+    .sch-pic{
+        width: 500px;
+        margin-bottom: 40px;
+    }
+    .sch-des{
+        font-size: 26px;
+    }
+    .grow{
+        background-color: hsl(256, 67%, 59%);
+        border-radius: 20px;
+        padding: 30px;
+        text-align: left;
+        color: hsl(0, 0%, 100%);
+        grid-column-start: 3;
+        grid-column-end: 5;
+        grid-row-end: 3;
+        grid-row-start: 3;
+        height: 365px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 780px;
+    }
+    .follow{
+        width: 400px;
+        margin-bottom: 5px;
+        margin-left: 10px;
+    }
+    .grow-des{
+        font-size: 56px;
+        text-align: left;
+        line-height: 55px;
+        font-weight: 500;
+        margin-top: 100px;
+    }
+    .per{
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 20px;
+        padding: 30px 30px 17px 30px;
+        text-align: left;
+        width: 380px;
+        height: 380px;
+        grid-column-start: 2;
+        grid-column-end: 3;
+        grid-row-end: 3;
+        grid-row-start: 3;
+    }
+    .per-no{
+        font-size: 110px;
+        font-weight: 600;
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 0px;
+    }
+    .per-no p{
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+    .per-growth{
+        font-size: 32px;
+        font-weight: 500;
+        margin-bottom: 50px;
+        margin-left: 10px;
+    }
+    .per-people{
+        width: 320px;
+        margin-bottom: 10px;
+        margin-left: 10px;
+    }
+    .create{
+        background-color: hsl(31, 66%, 93%);
+        border-radius: 20px;
+        padding: 30px 30px 17px 30px;
+        text-align: left;
+        width: 350px;
+        height: 530px;
+        grid-column-start: 1;
+        grid-column-end: 1;
+        grid-row-end: 3;
+        grid-row-start: 1;
+        margin-bottom: 40px;
+    }
+    .create-title{
+        font-size: 70px;
+        text-align: left;
+        line-height: 50px;
+        font-weight: 500;
+        margin-bottom: 50px;
+        margin-top: 80px;
+        letter-spacing: -5px;
+        margin-left: 10px;
+    }
+    .create-title small{
+        color: hsl(256, 67%, 59%);
+        font-weight: 500;
+        font-size: 55px;
+    }
+    .button{
+        width: 280px;
+        margin-bottom: 0px;
+        margin-left: 10px;
+    }
+    .write{
+        background-color: hsl(39, 100%, 71%);
+        border-radius: 15px;
+        padding: 25px 30px 0px 20px;
+        text-align: left;
+        width: 350px;
+        height: 700px;
+        grid-column-start: 1;
+        grid-column-end: 1;
+        grid-row-end: 4;
+        grid-row-start: 2;
+        margin-top: 150px;
+    }
+    .write-des{
+        font-size: 66px;
+        text-align: left;
+        line-height: 55px;
+        font-weight: 500;
+        margin-bottom: 100px;
+        margin-top: 30px;
+        margin-left: 20px;
+        letter-spacing: -3px;
+    }
+    .write-img{
+        margin-bottom: 0px;
+        width: 350px;
+        margin-left: 20px;
+    }
+}
+
+
